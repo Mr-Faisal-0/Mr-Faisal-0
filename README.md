@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Mr-Faisal-0
 - 👀 I’m interested in Machine Learning 
 - 🌱 I’m currently learning Artificial Intelligence and Machine Learning 
-- 📫 mohammed.faisal.3205@gmail.com
+- 📫 mohammedfaisalpasha0@gmail.com
 - 😄 Pronouns: He.His.Him
 - ⚡ Fun fact: I'm single 😜 
 
